@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CycleZone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CycleZone</h1>
+    <nav>
+      <a href="index.html">Početna</a>
+      <a href="cart.html">Košarica</a>
+    </nav>
+  </header>
+
+  <main>
+    <input type="text" id="searchInput" placeholder="Pretraži proizvode...">
+
+    <section id="product-list">
+      <!-- Proizvodi -->
+      <div class="product" data-name="Brdski bicikl">
+        <img src="slike/brdski.jpg" alt="Brdski bicikl">
+        <h3>Brdski bicikl</h3>
+        <p>Cijena: 599.00€</p>
+        <button onclick="addToCart('Brdski bicikl', 599)">Dodaj u košaricu</button>
+      </div>
+
+      <div class="product" data-name="Gradski bicikl">
+        <img src="slike/gradski.jpg" alt="Gradski bicikl">
+        <h3>Gradski bicikl</h3>
+        <p>Cijena: 449.00€</p>
+        <button onclick="addToCart('Gradski bicikl', 449)">Dodaj u košaricu</button>
+      </div>
+
+      <div class="product" data-name="Kaciga ProSafe">
+        <img src="slike/kaciga.jpg" alt="Kaciga">
+        <h3>Kaciga ProSafe</h3>
+        <p>Cijena: 59.00€</p>
+        <button onclick="addToCart('Kaciga ProSafe', 59)">Dodaj u košaricu</button>
+      </div>
+
+      <div class="product" data-name="Rukavice MTB">
+        <img src="slike/rukavice.jpg" alt="Rukavice">
+        <h3>Rukavice MTB</h3>
+        <p>Cijena: 29.00€</p>
+        <button onclick="addToCart('Rukavice MTB', 29)">Dodaj u košaricu</button>
+      </div>
+
+      <div class="product" data-name="Vanjska guma MAXXIS">
+        <img src="slike/guma_van.jpg" alt="Guma">
+        <h3>Vanjska guma MAXXIS</h3>
+        <p>Cijena: 19.00€</p>
+        <button onclick="addToCart('Vanjska guma MAXXIS', 19)">Dodaj u košaricu</button>
+      </div>
+
+      <div class="product" data-name="Pakne">
+        <img src="slike/pakne.jpg" alt="Pakne">
+        <h3>Pakne</h3>
+        <p>Cijena: 8.99€</p>
+        <button onclick="addToCart('Pakne', 8.99)">Dodaj u košaricu</button>
+      </div>
+
+      <div class="product" data-name="Gripovi">
+        <img src="slike/gripovi_lj.jpg" alt="Gripovi">
+        <h3>Gripovi</h3>
+        <p>Cijena: 11.99€</p>
+        <button onclick="addToCart('Gripovi', 11.99)">Dodaj u košaricu</button>
+      </div>
+
+      <div class="product" data-name="Sic">
+        <img src="slike/sic.jpg" alt="Sic">
+        <h3>Sic</h3>
+        <p>Cijena: 35.99€</p>
+        <button onclick="addToCart('Sic', 35.99)">Dodaj u košaricu</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Bicikli Shop</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
